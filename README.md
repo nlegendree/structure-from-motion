@@ -1,6 +1,6 @@
-# Programming Assignment 1
+# Structure from Motion (SfM)
 
-## Structure from Motion (SfM)
+> An academic project completed at DGIST as part of the Computer Vision course.
 
 Structure from Motion (SfM) is the process of estimating three-dimensional structures from two-dimensional image sequences. This implementation follows an incremental approach to reconstruct 3D scenes from a set of overlapping images.
 
@@ -18,12 +18,11 @@ Structure from Motion (SfM) is the process of estimating three-dimensional struc
 │   └── dataset_name/       # Results for each dataset
 │       └── *_step_XX.ply   # Output point clouds for each step
 ├── calibration/            # Calibration data
-│   └── images_calibration/ # Images for calibration
-│       └── *.jpg/png       # Calibration images
-│    └── res_calibration/   # Images for calibration
-│       └── K.txt           # Camera intrinsic matrix
+│   ├── images_calibration/ # Images for calibration
+│   │   └── *.jpg/png       # Calibration images
+│   └── res_calibration/    # Calibration results
+│       ├── K.txt           # Camera intrinsic matrix
 │       └── distortion.txt  # Camera distortion coefficients
-├── report.pdf              # Project report
 └── README.md               # Project documentation
 ```
 
