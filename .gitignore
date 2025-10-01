@@ -36,10 +36,16 @@ wheels/
 .LSOverride
 
 # Data and Results (large files)
-data/
+data/*
+!data/mydata/
+data/mydata/*
+
 res/
-calibration/images_calibration/
-calibration/res_calibration/
+
+calibration/images_calibration/*
+calibration/res_calibration/*
+!calibration/res_calibration/K.txt
+!calibration/res_calibration/distortion.txt
 
 # Reports and Documents
 *.pdf
