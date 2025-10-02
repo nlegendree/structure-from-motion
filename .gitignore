@@ -37,10 +37,13 @@ wheels/
 
 # Data and Results (large files)
 data/*
+!data/.gitkeep
 
 res/
 
-calibration/
+calibration/res_calibration/
+calibration/images_calibration/*
+!calibration/images_calibration/.gitkeep
 
 # Reports and Documents
 *.pdf

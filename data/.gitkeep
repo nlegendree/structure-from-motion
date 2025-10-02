@@ -1,0 +1,2 @@
+# Ce fichier permet de conserver le dossier data/ dans le repository
+# même quand il est vide ou que son contenu est ignoré par .gitignore
