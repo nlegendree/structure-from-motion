@@ -37,15 +37,10 @@ wheels/
 
 # Data and Results (large files)
 data/*
-!data/mydata/
-data/mydata/*
 
 res/
 
-calibration/images_calibration/*
-calibration/res_calibration/*
-!calibration/res_calibration/K.txt
-!calibration/res_calibration/distortion.txt
+calibration/
 
 # Reports and Documents
 *.pdf
