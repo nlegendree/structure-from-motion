@@ -91,3 +91,11 @@ This script:
 - Chessboard pattern images should be stored in `calibration/images_calibration/`
 - Calculates the camera intrinsic matrix (K) and distortion coefficients
 - Saves results as K.txt and distortion.txt in `calibration/res_calibration/`
+
+## License
+
+Academic project - DGIST South Korea
+
+---
+
+*Developed as part of the Computer Vision course*
